@@ -10,6 +10,7 @@
 - [คิวช่วยเหลือ · Support Desk](support-desk/README.md) — กรองและปิดเคส พร้อมติดตามทีมและความเร่งด่วน
 - [ตารางจองห้อง · Room Bookings](room-bookings/README.md) — ตรวจเวลาชนกันและจองช่วงว่าง
 - [วันลาของทีม · Team Leave](team-leave/README.md) — ตรวจสิทธิ์คงเหลือและอนุมัติคำขอลา
+- [Folder Footprint](folder-footprint/README.md) — ดูโฟลเดอร์ที่ใช้พื้นที่มากที่สุดและส่งออกรายงาน
 - [โต๊ะยืมของ · Lending Desk](lending-desk/README.md) — ดูสต็อกอุปกรณ์ส่วนกลาง ยืม/คืน และเปิดดูประวัติ
 - [ชั้นเก็บอะไหล่ · Parts Inventory](parts-inventory/README.md) — เบิกอะไหล่และกรองของที่ถึงจุดสั่งซื้อ
 - [สมุดรายจ่าย · Monthly Expenses](monthly-expenses/README.md) — เลือกเดือนและหมวดเพื่อดูรายการกับยอดรวม
@@ -86,6 +87,8 @@ The separate [Support Desk queue](support-desk/README.md) demonstrates the D01 f
 The [Room Bookings dashboard](room-bookings/README.md) checks room and time-slot conflicts before a booking is saved.
 
 The [Team Leave dashboard](team-leave/README.md) tracks sample leave balances and requests, with an approval flow that persists without deducting days twice.
+
+The [Folder Footprint utility](folder-footprint/README.md) scans folder sizes offline and exports a standalone HTML report, skipping junctions and symbolic links.
 
 ### Features
 
