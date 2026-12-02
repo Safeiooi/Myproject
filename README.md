@@ -11,6 +11,7 @@
 - [ชั้นเก็บอะไหล่ · Parts Inventory](parts-inventory/README.md) — เบิกอะไหล่และกรองของที่ถึงจุดสั่งซื้อ
 - [สมุดรายจ่าย · Monthly Expenses](monthly-expenses/README.md) — เลือกเดือนและหมวดเพื่อดูรายการกับยอดรวม
 - [มิเตอร์พลังงาน · Energy Meter](energy-meter/README.md) — เทียบการใช้ไฟสองสัปดาห์และดูเปอร์เซ็นต์เปลี่ยนแปลง
+- [โหวตหัวข้อเวิร์กช็อป · Workshop Poll](workshop-poll/README.md) — โหวตครั้งเดียว ดูคะแนนเสมอ และจำผลหลังรีเฟรช
 - [Folder Report สำหรับ Windows](#เครื่องมือ-windows-folder-report) — สรุปขนาดไฟล์ในโฟลเดอร์ด้วย PowerShell
 
 ### โปรเจกต์นี้ทำอะไร และช่วยอย่างไร
@@ -103,6 +104,10 @@ The [Monthly Expenses dashboard](monthly-expenses/README.md) shows sample spendi
 ### Energy Meter
 
 The [Energy Meter dashboard](energy-meter/README.md) compares office electricity use by zone. Zone A shows 120 kWh in week one and 90 kWh in week two—a 30 kWh or 25% decrease.
+
+### Workshop Poll
+
+The [Workshop Poll](workshop-poll/README.md) lets club members vote once per browser, shows live vote bars, and remembers the vote after a refresh.
 
 ### Windows utility: Folder Report
 
