@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202c31">
+  <meta name="description" content="เปรียบเทียบการใช้ไฟฟ้าของสำนักงานตามโซนและสัปดาห์">
+  <link rel="icon" href="assets/plug.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>มิเตอร์พลังงาน · Energy Meter</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="มิเตอร์พลังงาน หน้าหลัก">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M11 5v8M21 5v8M8 13h16v3a8 8 0 0 1-7 8v4h-6v-4a8 8 0 0 1-7-8v-3h4Z"/><path d="m17 14-4 6h4l-2 4"/></svg>
+      </span>
+      <span><strong>มิเตอร์พลังงาน</strong><small>OFFICE ENERGY · kWh</small></span>
+    </a>
+    <span class="offline-label"><span></span> ข้อมูลตัวอย่างในเครื่อง</span>
+  </header>
+
+  <main class="page">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">FACILITY REPORT · 01</p>
+        <h1 id="page-title">ใช้ไฟมากน้อย<br><span>เห็นแนวโน้มได้ทันที</span></h1>
+        <p>เทียบการใช้ไฟรายสัปดาห์ในแต่ละโซน เพื่อหาจุดที่เปลี่ยนและวางแผนประหยัดพลังงาน</p>
+      </div>
+      <div class="intro-art" aria-hidden="true">
+        <div class="electric-halo"></div>
+        <svg viewBox="0 0 100 120"><path d="M31 13v28M69 13v28M19 41h62v10a31 31 0 0 1-25 30v22H44V81a31 31 0 0 1-25-30V41Z"/><path d="m54 45-17 26h17l-9 22"/></svg>
+        <span>POWER<br>CHECK</span>
+      </div>
+      <span class="intro-stamp">อ่านง่าย ใช้จริง · 2027</span>
+    </section>
+
+    <section class="control-row" aria-label="เลือกโซนสำนักงาน">
+      <div>
+        <p class="eyebrow">ZONE SELECT · 02</p>
+        <h2>เลือกโซนที่ต้องการเปรียบเทียบ</h2>
+      </div>
+      <label class="zone-control">
+        <span>โซนสำนักงาน</span>
+        <select id="zone-select" aria-label="เลือกโซนสำนักงาน">
+          <option value="B">โซน B · ห้องทำงาน</option>
+          <option value="A">โซน A · ห้องประชุม</option>
+          <option value="C">โซน C · พื้นที่ส่วนกลาง</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="results" aria-labelledby="comparison-title">
+      <div class="results-heading">
+        <div>
+          <p class="eyebrow">WEEKLY COMPARISON · 03</p>
+          <h2 id="comparison-title"><span id="zone-title">โซน B</span> · ใช้ไฟรายสัปดาห์</h2>
+        </div>
+        <span class="unit-chip">หน่วยกิโลวัตต์ชั่วโมง · kWh</span>
+      </div>
+
+      <div class="comparison-grid">
+        <div class="chart-panel">
+          <div class="chart-caption">
+            <span>การใช้พลังงาน</span>
+            <span>หน่วย kWh</span>
+          </div>
+          <div class="bar-chart" id="bar-chart" role="img" aria-label="กราฟเปรียบเทียบการใช้พลังงานสองสัปดาห์"></div>
+          <div class="delta-card" id="delta-card" aria-live="polite">
+            <span class="delta-icon" id="delta-icon" aria-hidden="true">↘</span>
+            <span><small>เปลี่ยนจากสัปดาห์แรก</small><strong id="delta-value"></strong></span>
+            <strong class="delta-percent" id="delta-percent"></strong>
+          </div>
+        </div>
+
+        <aside class="insight-card">
+          <span class="insight-icon" aria-hidden="true">⚡</span>
+          <p class="eyebrow">QUICK INSIGHT · 04</p>
+          <h3 id="insight-title">แนวโน้มการใช้ไฟ</h3>
+          <p id="insight-copy"></p>
+          <div class="total-box">
+            <span>ใช้รวมสองสัปดาห์</span>
+            <strong id="period-total"></strong>
+          </div>
+        </aside>
+      </div>
+
+      <div class="table-section">
+        <div class="table-heading">
+          <div><p class="eyebrow">METER READINGS · 05</p><h3>ตัวเลขรายสัปดาห์</h3></div>
+          <span id="table-zone-label"></span>
+        </div>
+        <table class="reading-table">
+          <thead>
+            <tr><th scope="col">ช่วงเวลา</th><th scope="col">ใช้พลังงาน</th><th scope="col">เปลี่ยนจากสัปดาห์แรก</th></tr>
+          </thead>
+          <tbody id="reading-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>ใช้ข้อมูลให้เป็น เห็นโอกาสประหยัดไฟ</span>
+      <span>ข้อมูลตัวอย่าง · ไม่ได้เชื่อมต่อมิเตอร์จริง</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

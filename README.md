@@ -10,6 +10,7 @@
 - [โต๊ะยืมของ · Lending Desk](lending-desk/README.md) — ดูสต็อกอุปกรณ์ส่วนกลาง ยืม/คืน และเปิดดูประวัติ
 - [ชั้นเก็บอะไหล่ · Parts Inventory](parts-inventory/README.md) — เบิกอะไหล่และกรองของที่ถึงจุดสั่งซื้อ
 - [สมุดรายจ่าย · Monthly Expenses](monthly-expenses/README.md) — เลือกเดือนและหมวดเพื่อดูรายการกับยอดรวม
+- [มิเตอร์พลังงาน · Energy Meter](energy-meter/README.md) — เทียบการใช้ไฟสองสัปดาห์และดูเปอร์เซ็นต์เปลี่ยนแปลง
 - [Folder Report สำหรับ Windows](#เครื่องมือ-windows-folder-report) — สรุปขนาดไฟล์ในโฟลเดอร์ด้วย PowerShell
 
 ### โปรเจกต์นี้ทำอะไร และช่วยอย่างไร
@@ -98,6 +99,10 @@ The [Parts Inventory dashboard](parts-inventory/README.md) tracks stock codes, s
 ### Monthly Expenses
 
 The [Monthly Expenses dashboard](monthly-expenses/README.md) shows sample spending by month and category. Select January 2027 and **อาหาร** to see two food purchases totaling 200 baht.
+
+### Energy Meter
+
+The [Energy Meter dashboard](energy-meter/README.md) compares office electricity use by zone. Zone A shows 120 kWh in week one and 90 kWh in week two—a 30 kWh or 25% decrease.
 
 ### Windows utility: Folder Report
 
