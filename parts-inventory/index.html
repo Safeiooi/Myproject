@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263a42">
+  <meta name="description" content="ชั้นเก็บอะไหล่ — เช็กจำนวนคงเหลือ จุดสั่งซื้อ และเบิกของได้ในที่เดียว">
+  <link rel="icon" href="assets/parts-box.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>ชั้นเก็บอะไหล่ · Parts Inventory</title>
+</head>
+<body>
+  <svg class="icon-library" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-box" viewBox="0 0 64 64">
+      <path d="m8 20 24-12 24 12v26L32 58 8 46V20Z" fill="currentColor" fill-opacity=".14"/>
+      <path d="m8 20 24-12 24 12v26L32 58 8 46V20Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+      <path d="m8 20 24 13 24-13M32 33v25M22 15l24 13" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M25 42h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24">
+      <path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#" aria-label="ชั้นเก็บอะไหล่ หน้าหลัก">
+        <span class="brand-icon"><svg class="icon"><use href="#icon-box"/></svg></span>
+        <span class="brand-text"><strong>ชั้นเก็บอะไหล่</strong><small>PARTS INVENTORY · B2</small></span>
+      </a>
+      <span class="saved-state"><span class="saved-dot"></span> บันทึกในเครื่องแล้ว</span>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">STOCKROOM · PARTS DESK</p>
+        <h1 id="page-title">ของอยู่ชั้นไหน<br><span>เหลือเท่าไร รู้เลย</span></h1>
+        <p>เช็กสต็อกให้ทันก่อนงานสะดุด เบิกได้ทีละจำนวนและเห็นของที่ต้องเติมทันที</p>
+        <a class="hero-link" href="#parts-list">เปิดชั้นอะไหล่ <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-illustration" aria-hidden="true">
+        <div class="shelf-wall">
+          <div class="shelf shelf-top"><span class="shelf-label">A1</span><i></i><i></i><i></i></div>
+          <div class="shelf shelf-bottom"><span class="shelf-label">B2</span><div class="cable-roll"></div><div class="cable-roll small-roll"></div></div>
+        </div>
+        <div class="hero-box">
+          <svg class="hero-box-icon"><use href="#icon-box"/></svg>
+          <span>PARTS<br>IN / OUT</span>
+        </div>
+        <span class="hero-note">หยิบเท่าที่ใช้<br>เติมเท่าที่ควร</span>
+      </div>
+      <div class="hero-stamp">บันทึกสต็อก · 01</div>
+    </section>
+
+    <section class="stats" aria-label="สรุปสต็อกอะไหล่">
+      <article class="stat-card">
+        <div class="stat-label">ชนิดอะไหล่</div>
+        <div class="stat-value" id="item-count">0</div>
+        <div class="stat-caption">รายการบนชั้น</div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-label">คงเหลือทั้งหมด</div>
+        <div class="stat-value" id="unit-count">0</div>
+        <div class="stat-caption">ชิ้น · รวมทุกชนิด</div>
+      </article>
+      <article class="stat-card stat-attention">
+        <div class="stat-label">ต้องเติม</div>
+        <div class="stat-value" id="restock-count">0</div>
+        <div class="stat-caption">ถึงจุดสั่งซื้อแล้ว</div>
+      </article>
+    </section>
+
+    <section class="inventory-section" id="parts-list" aria-labelledby="inventory-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SHELF CHECK · 02</p>
+          <h2 id="inventory-title">รายการอะไหล่</h2>
+        </div>
+        <span class="items-count" id="visible-count" aria-live="polite"></span>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-field">
+          <svg class="icon search-icon" aria-hidden="true"><use href="#icon-search"/></svg>
+          <input id="search-input" type="search" placeholder="ค้นหารหัส ชื่อ หรือชั้น..." aria-label="ค้นหาอะไหล่จากรหัส ชื่อ หรือชั้น">
+        </label>
+        <label class="filter-field">
+          <span>แสดง</span>
+          <select id="status-filter" aria-label="กรองตามสถานะสต็อก">
+            <option value="all">ทุกสถานะ</option>
+            <option value="ready">พร้อมใช้</option>
+            <option value="restock">ต้องเติม</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="table-wrap">
+        <table class="inventory-table">
+          <thead>
+            <tr>
+              <th scope="col">อะไหล่</th>
+              <th scope="col">ตำแหน่ง</th>
+              <th scope="col">คงเหลือ</th>
+              <th scope="col">จุดสั่งซื้อ</th>
+              <th scope="col">สถานะ</th>
+              <th scope="col"><span class="sr-only">การทำงาน</span></th>
+            </tr>
+          </thead>
+          <tbody id="inventory-body"></tbody>
+        </table>
+        <div class="empty-state" id="empty-state" hidden>
+          <svg class="empty-icon" aria-hidden="true"><use href="#icon-box"/></svg>
+          <strong>ไม่พบอะไหล่ในชั้นนี้</strong>
+          <span>ลองเปลี่ยนคำค้นหาหรือตัวกรอง</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="activity-panel" aria-labelledby="activity-title">
+      <div class="section-heading activity-heading">
+        <div>
+          <p class="eyebrow">PICKING SLIP · 03</p>
+          <h2 id="activity-title">รายการเบิกล่าสุด</h2>
+        </div>
+        <span class="activity-tag">บันทึกอัตโนมัติ</span>
+      </div>
+      <div class="activity-list" id="activity-list" aria-live="polite"></div>
+    </section>
+
+    <footer class="footer">
+      <span><svg class="icon footer-icon"><use href="#icon-box"/></svg> หยิบของเป็นที่ เบิกของเป็นระบบ</span>
+      <span>เก็บข้อมูลในเบราว์เซอร์เครื่องนี้</span>
+    </footer>
+  </main>
+
+  <dialog class="withdraw-dialog" id="withdraw-dialog" aria-labelledby="dialog-title">
+    <form class="dialog-card" id="withdraw-form">
+      <div class="dialog-header">
+        <div><p class="eyebrow">PICKING SLIP</p><h2 id="dialog-title">เบิกอะไหล่</h2></div>
+        <button class="close-button" id="close-dialog" type="button" aria-label="ปิดหน้าต่าง">×</button>
+      </div>
+      <div class="selected-part" id="selected-part"></div>
+      <label class="form-label" for="withdraw-quantity">จำนวนที่ต้องการเบิก</label>
+      <div class="quantity-input-wrap">
+        <input id="withdraw-quantity" class="quantity-input" name="quantity" type="number" min="1" step="1" required>
+        <span id="quantity-unit">ชิ้น</span>
+      </div>
+      <p class="field-error" id="quantity-error" aria-live="polite"></p>
+      <label class="form-label" for="withdraw-note">หมายเหตุ <span>(ไม่บังคับ)</span></label>
+      <input id="withdraw-note" class="text-input" name="note" type="text" maxlength="80" placeholder="เช่น ซ่อมอุปกรณ์ห้องประชุม">
+      <div class="dialog-actions">
+        <button class="button button-quiet" id="cancel-dialog" type="button">ยกเลิก</button>
+        <button class="button button-primary" type="submit"><svg class="icon"><use href="#icon-minus"/></svg> ยืนยันการเบิก</button>
+      </div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

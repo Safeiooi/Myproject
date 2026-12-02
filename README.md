@@ -4,6 +4,13 @@
 
 ## ภาษาไทย
 
+### ตัวอย่างโปรเจกต์ในรีโพนี้
+
+- [Helpdesk Dashboard](index.html) — ติดตาม ค้นหา และปิดเคสซัพพอร์ตแบบออฟไลน์
+- [โต๊ะยืมของ · Lending Desk](lending-desk/README.md) — ดูสต็อกอุปกรณ์ส่วนกลาง ยืม/คืน และเปิดดูประวัติ
+- [ชั้นเก็บอะไหล่ · Parts Inventory](parts-inventory/README.md) — เบิกอะไหล่และกรองของที่ถึงจุดสั่งซื้อ
+- [Folder Report สำหรับ Windows](#เครื่องมือ-windows-folder-report) — สรุปขนาดไฟล์ในโฟลเดอร์ด้วย PowerShell
+
 ### โปรเจกต์นี้ทำอะไร และช่วยอย่างไร
 
 Helpdesk Dashboard เป็นหน้าเว็บสำหรับทีมซัพพอร์ตขนาดเล็ก ใช้รวบรวมคำขอหรือปัญหาจากผู้ใช้ไว้ในรายการเดียว แทนการไล่ดูหลายที่ ช่วยให้ทีมเห็นจำนวนเคสที่ยังต้องจัดการและเคสที่ปิดแล้ว ค้นหาเรื่องที่ต้องการ กรองตามสถานะ และดูจำนวนงานแยกตามหมวดหมู่ได้ทันที จึงช่วยลดโอกาสลืมติดตามคำขอและทำให้เห็นภาพรวมงานของทีมง่ายขึ้น
@@ -25,6 +32,39 @@ Helpdesk Dashboard เป็นหน้าเว็บสำหรับที�
 3. ข้อมูลจะถูกเก็บไว้ในเบราว์เซอร์เครื่องเดิมโดยอัตโนมัติ
 
 ครั้งแรกที่เปิดจะมีเคสตัวอย่าง 8 รายการให้ทดลองใช้งาน
+
+### เครื่องมือ Windows: Folder Report
+
+`folder-report.bat` สร้างรายงานพื้นที่ของโฟลเดอร์ที่เลือก โดยใช้ PowerShell ที่มีมากับ Windows รองรับการลากโฟลเดอร์มาวางบนไฟล์ `.bat` หรือดับเบิลคลิกแล้วกรอกพาธเอง รวมถึงพาธภาษาไทยและชื่อที่มีช่องว่าง
+
+รายงาน `.txt` จะถูกบันทึกไว้ข้างไฟล์เครื่องมือ โดยมีวันและเวลาในชื่อไฟล์ แล้วเปิดให้อัตโนมัติ รายงานเรียงนามสกุลตามขนาดรวมจากมากไปน้อย แสดงจำนวนไฟล์และขนาดของแต่ละกลุ่ม พร้อมรายชื่อไฟล์ที่ใหญ่ที่สุดไม่เกิน 5 ไฟล์ เครื่องมืออ่านไฟล์ต้นฉบับเท่านั้น ไม่ย้าย เปลี่ยนชื่อ หรือลบไฟล์
+
+**ตัวอย่างรายงาน**
+
+```text
+FOLDER REPORT
+=============
+Folder: C:\Users\Nok\Documents\งาน ลูกค้า
+Generated: 2026-12-02 18:00:00
+Files found: 4
+Total size: 1.32 MB (1,385,267 bytes)
+
+BY EXTENSION (largest total size first)
+---------------------------------------
+  Extension                 Files      Total bytes
+  .jpg                          2        1,258,291 (1.20 MB)
+  .pdf                          1          122,880 (120.00 KB)
+  [no extension]                1            4,096 (4.00 KB)
+
+LARGEST FILES (up to 5)
+-----------------------
+1. C:\Users\Nok\Documents\งาน ลูกค้า\ภาพปก.jpg - 1,200,000 bytes (1.14 MB)
+2. C:\Users\Nok\Documents\งาน ลูกค้า\สัญญา.pdf - 122,880 bytes (120.00 KB)
+3. C:\Users\Nok\Documents\งาน ลูกค้า\รูปย่อ.jpg - 58,291 bytes (56.92 KB)
+4. C:\Users\Nok\Documents\งาน ลูกค้า\NOTES - 4,096 bytes (4.00 KB)
+```
+
+โฟลเดอร์ว่างจะแสดง `Files found: 0`, `Total size: 0 B`, และข้อความว่าไม่มีไฟล์ในทั้งสองส่วนของรายงาน
 
 ## English
 
@@ -49,3 +89,15 @@ Helpdesk Dashboard is a simple ticket tracker for small support teams. It brings
 3. Your data is saved automatically in that browser on that device.
 
 The first launch includes eight sample tickets to explore.
+
+### Parts Inventory
+
+The [Parts Inventory dashboard](parts-inventory/README.md) tracks stock codes, shelf locations, on-hand quantities, and reorder points. Try withdrawing four USB-C cables from `CB-12`, then filter to **ต้องเติม** to see its remaining stock and reorder threshold.
+
+### Windows utility: Folder Report
+
+`folder-report.bat` creates a disk-usage report for a selected folder using the PowerShell included with Windows. Drag a folder onto the `.bat` file, or double-click it and enter a path. Paths with spaces and Thai names are supported.
+
+The timestamped `.txt` report is saved beside the tool and opened automatically. It lists extensions in descending order by total size, with file counts and sizes, followed by up to five largest files. Source files are read only; the tool never moves, renames, or deletes them.
+
+The example report above shows the output format. For an empty folder, the report shows zero files, `0 B` total size, and a no-files message in both sections.
