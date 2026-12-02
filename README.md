@@ -9,6 +9,7 @@
 - [Helpdesk Dashboard](index.html) — ติดตาม ค้นหา และปิดเคสซัพพอร์ตแบบออฟไลน์
 - [โต๊ะยืมของ · Lending Desk](lending-desk/README.md) — ดูสต็อกอุปกรณ์ส่วนกลาง ยืม/คืน และเปิดดูประวัติ
 - [ชั้นเก็บอะไหล่ · Parts Inventory](parts-inventory/README.md) — เบิกอะไหล่และกรองของที่ถึงจุดสั่งซื้อ
+- [สมุดรายจ่าย · Monthly Expenses](monthly-expenses/README.md) — เลือกเดือนและหมวดเพื่อดูรายการกับยอดรวม
 - [Folder Report สำหรับ Windows](#เครื่องมือ-windows-folder-report) — สรุปขนาดไฟล์ในโฟลเดอร์ด้วย PowerShell
 
 ### โปรเจกต์นี้ทำอะไร และช่วยอย่างไร
@@ -93,6 +94,10 @@ The first launch includes eight sample tickets to explore.
 ### Parts Inventory
 
 The [Parts Inventory dashboard](parts-inventory/README.md) tracks stock codes, shelf locations, on-hand quantities, and reorder points. Try withdrawing four USB-C cables from `CB-12`, then filter to **ต้องเติม** to see its remaining stock and reorder threshold.
+
+### Monthly Expenses
+
+The [Monthly Expenses dashboard](monthly-expenses/README.md) shows sample spending by month and category. Select January 2027 and **อาหาร** to see two food purchases totaling 200 baht.
 
 ### Windows utility: Folder Report
 
