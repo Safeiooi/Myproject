@@ -402,7 +402,7 @@
             </div>
             <div class="ticket-side">
               <span class="status ${isOpen ? "status-open" : "status-closed"}">${isOpen ? "ยังเปิด" : "ปิดแล้ว"}</span>
-              ${isOpen ? `<button class="close-button" type="button" data-close-id="${escapeHtml(ticket.id)}" aria-label="ปิดเคส ${escapeHtml(ticket.title)}">ปิดเคส</button>` : ""}
+              <button class="close-button" type="button" data-ticket-action="${isOpen ? "close" : "reopen"}" data-ticket-id="${escapeHtml(ticket.id)}" aria-label="${isOpen ? "ปิดเคส" : "เปิดเคสอีกครั้ง"} ${escapeHtml(ticket.title)}">${isOpen ? "ปิดเคส" : "เปิดอีกครั้ง"}</button>
             </div>
           </article>`;
         }).join("");
@@ -483,18 +483,24 @@
         showToast("เพิ่มเคสใหม่เรียบร้อยแล้ว");
       });
       elements.list.addEventListener("click", event => {
-        const button = event.target.closest("[data-close-id]");
+        const button = event.target.closest("[data-ticket-action]");
         if (!button) return;
-        const index = tickets.findIndex(ticket => ticket.id === button.dataset.closeId);
-        if (index < 0 || tickets[index].status !== "open") return;
+        const action = button.dataset.ticketAction;
+        if (action !== "close" && action !== "reopen") return;
+        const nextStatus = action === "close" ? "closed" : "open";
+        const expectedStatus = action === "close" ? "open" : "closed";
+        const index = tickets.findIndex(ticket =>
+          ticket.id === button.dataset.ticketId && ticket.status === expectedStatus
+        );
+        if (index < 0) return;
         const previousStatus = tickets[index].status;
-        tickets[index].status = "closed";
+        tickets[index].status = nextStatus;
         if (!saveTickets()) {
           tickets[index].status = previousStatus;
           return;
         }
         render();
-        showToast("ปิดเคสเรียบร้อยแล้ว");
+        showToast(nextStatus === "closed" ? "ปิดเคสเรียบร้อยแล้ว" : "เปิดเคสอีกครั้งเรียบร้อยแล้ว");
       });
       elements.search.addEventListener("input", renderTickets);
       elements.filter.addEventListener("change", renderTickets);
