@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#51417a">
+  <meta name="description" content="แดชบอร์ดวันลาทีม เลือกพนักงาน ตรวจสิทธิ์คงเหลือ และอนุมัติคำขอ">
+  <link rel="icon" href="assets/calendar-check.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>วันลาของทีม · Team Leave</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="วันลาของทีม หน้าหลัก">
+      <span class="brand-icon"><img src="assets/calendar-check.svg" alt="" aria-hidden="true"></span>
+      <span><strong>วันลาของทีม</strong><small>TEAM LEAVE · DESK</small></span>
+    </a>
+    <span class="offline-label"><span></span> ข้อมูลเก็บในเครื่องนี้</span>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">TEAM LEAVE · 03</p>
+        <h1 id="page-title">วันลาชัดเจน<br><span>ทีมวางแผนได้สบายใจ</span></h1>
+        <p>เลือกพนักงาน ดูสิทธิ์คงเหลือ และพิจารณาคำขอลาในที่เดียว</p>
+      </div>
+      <img class="hero-icon" src="assets/calendar-check.svg" alt="" aria-hidden="true">
+      <span class="hero-stamp">ทีมเล็กช่วยกัน · 03</span>
+    </section>
+
+    <section class="summary" aria-label="สรุปคำขอลา">
+      <article class="summary-card"><span>คำขอทั้งหมด</span><strong id="total-count">0</strong><small>รายการในทีม</small></article>
+      <article class="summary-card summary-pending"><span>รอพิจารณา</span><strong id="pending-count">0</strong><small>ยังไม่ได้อนุมัติ</small></article>
+      <article class="summary-card summary-approved"><span>อนุมัติแล้ว</span><strong id="approved-count">0</strong><small>บันทึกเรียบร้อย</small></article>
+    </section>
+
+    <section class="workspace" aria-label="จัดการวันลา">
+      <aside class="employee-panel" aria-labelledby="employee-title">
+        <p class="eyebrow">EMPLOYEE · 01</p>
+        <h2 id="employee-title">สิทธิ์วันลาคงเหลือ</h2>
+        <label for="employee-select">เลือกพนักงาน</label>
+        <select id="employee-select"></select>
+        <div class="balance-card" aria-live="polite">
+          <div class="balance-heading"><span id="employee-name"></span><span class="balance-caption">วันทำงาน</span></div>
+          <p class="balance-number"><strong id="balance-count">0</strong><span>วัน</span></p>
+          <p class="balance-note">สิทธิ์วันลาที่ยังใช้ได้</p>
+        </div>
+        <p class="employee-note">ยอดคงเหลือจะเปลี่ยนเมื่ออนุมัติคำขอเท่านั้น</p>
+      </aside>
+
+      <section class="requests-panel" aria-labelledby="requests-title">
+        <div class="panel-heading">
+          <div><p class="eyebrow">REQUESTS · 02</p><h2 id="requests-title">คำขอลาพนักงาน</h2></div>
+          <span class="request-count" id="visible-count" aria-live="polite"></span>
+        </div>
+        <div class="request-list" id="request-list"></div>
+        <div class="empty-state" id="empty-state" hidden>พนักงานคนนี้ยังไม่มีคำขอลา</div>
+        <div class="status-message" id="status-message" role="status" aria-live="polite" hidden></div>
+        <div class="panel-footer">
+          <span>สถานะกำกับด้วยข้อความและสี</span>
+          <span>ข้อมูลตัวอย่าง · ใช้งานออฟไลน์</span>
+        </div>
+      </section>
+    </section>
+
+    <footer class="footer">
+      <span>พิจารณาคำขออย่างชัดเจน ไม่หักสิทธิ์ซ้ำ</span>
+      <span>ไม่มีการส่งข้อมูลออกจากเครื่อง</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
