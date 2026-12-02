@@ -14,6 +14,7 @@
 - [โหวตหัวข้อเวิร์กช็อป · Workshop Poll](workshop-poll/README.md) — โหวตครั้งเดียว ดูคะแนนเสมอ และจำผลหลังรีเฟรช
 - [ทบทวนคำศัพท์ · Vocabulary Review](vocabulary-review/README.md) — พลิกบัตรศัพท์ญี่ปุ่นและติดตามคำที่จำได้
 - [แจ้งเรื่องชุมชน · Community Reports](community-reports/README.md) — กรองพื้นที่ รับเรื่อง และดูประวัติสถานะ
+- [วาระประชุม · Meeting Agenda](meeting-agenda/README.md) — เลื่อนวาระและคำนวณเวลาเริ่ม–จบใหม่
 - [Folder Report สำหรับ Windows](#เครื่องมือ-windows-folder-report) — สรุปขนาดไฟล์ในโฟลเดอร์ด้วย PowerShell
 
 ### โปรเจกต์นี้ทำอะไร และช่วยอย่างไร
@@ -118,6 +119,10 @@ The [Vocabulary Review deck](vocabulary-review/README.md) provides six Japanese 
 ### Community Reports
 
 The [Community Reports dashboard](community-reports/README.md) filters sample neighborhood issues by area, updates their status, and shows each report's ordered history.
+
+### Meeting Agenda
+
+The [Meeting Agenda dashboard](meeting-agenda/README.md) recalculates times when topics move. Moving **งานถัดไป** up makes it start at 09:10, moves **ตัดสินใจ** to 09:15, and keeps the meeting end at 09:35.
 
 ### Windows utility: Folder Report
 
