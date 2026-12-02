@@ -11,6 +11,7 @@
 - [ตารางจองห้อง · Room Bookings](room-bookings/README.md) — ตรวจเวลาชนกันและจองช่วงว่าง
 - [วันลาของทีม · Team Leave](team-leave/README.md) — ตรวจสิทธิ์คงเหลือและอนุมัติคำขอลา
 - [Folder Footprint](folder-footprint/README.md) — ดูโฟลเดอร์ที่ใช้พื้นที่มากที่สุดและส่งออกรายงาน
+- [Photo Contact Sheet](photo-contact-sheet/README.md) — รวมภาพ JPEG/PNG สี่คอลัมน์พร้อมชื่อไฟล์
 - [โต๊ะยืมของ · Lending Desk](lending-desk/README.md) — ดูสต็อกอุปกรณ์ส่วนกลาง ยืม/คืน และเปิดดูประวัติ
 - [ชั้นเก็บอะไหล่ · Parts Inventory](parts-inventory/README.md) — เบิกอะไหล่และกรองของที่ถึงจุดสั่งซื้อ
 - [สมุดรายจ่าย · Monthly Expenses](monthly-expenses/README.md) — เลือกเดือนและหมวดเพื่อดูรายการกับยอดรวม
@@ -89,6 +90,8 @@ The [Room Bookings dashboard](room-bookings/README.md) checks room and time-slot
 The [Team Leave dashboard](team-leave/README.md) tracks sample leave balances and requests, with an approval flow that persists without deducting days twice.
 
 The [Folder Footprint utility](folder-footprint/README.md) scans folder sizes offline and exports a standalone HTML report, skipping junctions and symbolic links.
+
+The [Photo Contact Sheet utility](photo-contact-sheet/README.md) arranges JPEG/PNG previews in a four-column PNG while preserving image proportions.
 
 ### Features
 
