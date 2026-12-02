@@ -13,6 +13,7 @@
 - [มิเตอร์พลังงาน · Energy Meter](energy-meter/README.md) — เทียบการใช้ไฟสองสัปดาห์และดูเปอร์เซ็นต์เปลี่ยนแปลง
 - [โหวตหัวข้อเวิร์กช็อป · Workshop Poll](workshop-poll/README.md) — โหวตครั้งเดียว ดูคะแนนเสมอ และจำผลหลังรีเฟรช
 - [ทบทวนคำศัพท์ · Vocabulary Review](vocabulary-review/README.md) — พลิกบัตรศัพท์ญี่ปุ่นและติดตามคำที่จำได้
+- [แจ้งเรื่องชุมชน · Community Reports](community-reports/README.md) — กรองพื้นที่ รับเรื่อง และดูประวัติสถานะ
 - [Folder Report สำหรับ Windows](#เครื่องมือ-windows-folder-report) — สรุปขนาดไฟล์ในโฟลเดอร์ด้วย PowerShell
 
 ### โปรเจกต์นี้ทำอะไร และช่วยอย่างไร
@@ -113,6 +114,10 @@ The [Workshop Poll](workshop-poll/README.md) lets club members vote once per bro
 ### Vocabulary Review
 
 The [Vocabulary Review deck](vocabulary-review/README.md) provides six Japanese flashcards with Thai meanings. Mark **猫（ねこ）** and **水（みず）** as known to see two remembered cards and four still to review.
+
+### Community Reports
+
+The [Community Reports dashboard](community-reports/README.md) filters sample neighborhood issues by area, updates their status, and shows each report's ordered history.
 
 ### Windows utility: Folder Report
 
