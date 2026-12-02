@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4a3435">
+  <meta name="description" content="กระดานโหวตหัวข้อเวิร์กช็อป ชมผลคะแนนและโหวตได้หนึ่งครั้ง">
+  <link rel="icon" href="assets/ballot.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>โหวตหัวข้อเวิร์กช็อป · Workshop Poll</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="กระดานโหวต หน้าหลัก">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M7 14h18v14H7zM11 14V8h10v6M13 21l2 2 5-6"/><path d="M16 4v5M5 8l4 4M27 8l-4 4"/></svg>
+      </span>
+      <span><strong>กระดานโหวต</strong><small>CLUB WORKSHOP · POLL</small></span>
+    </a>
+    <span class="offline-label"><span></span> โหวตหนึ่งครั้งต่อเบราว์เซอร์</span>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">CLUB MEETUP · 01</p>
+        <h1 id="page-title">ครั้งหน้าอยาก<br><span>เรียนรู้อะไรด้วยกัน?</span></h1>
+        <p>เลือกหัวข้อเวิร์กช็อปที่ชอบ แล้วมาดูผลโหวตของทั้งชมรมไปพร้อมกัน</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="sun-disc"></span>
+        <svg viewBox="0 0 120 112">
+          <path d="m22 34 38-18 38 18-38 19-38-19Z"/>
+          <path d="M22 34v44l38 19 38-19V34M60 53v44M42 25l38 19"/>
+          <path d="m42 45 12 6v17l-12-6V45Z"/>
+          <path d="M56 3v17M47 13l9 9 9-9"/>
+        </svg>
+        <span>YOUR<br>IDEA<br>COUNTS</span>
+      </div>
+      <span class="hero-stamp">เสียงของคุณสำคัญ · 2027</span>
+    </section>
+
+    <section class="poll-card" aria-labelledby="poll-title">
+      <div class="poll-heading">
+        <div>
+          <p class="eyebrow">VOTE FOR A TOPIC · 02</p>
+          <h2 id="poll-title">เลือกหัวข้อที่อยากเข้าร่วม</h2>
+        </div>
+        <div class="total-badge"><span>ผู้โหวต</span><strong id="total-votes">5</strong></div>
+      </div>
+
+      <form id="poll-form">
+        <fieldset class="choices" id="choices">
+          <legend class="sr-only">เลือกหัวข้อเวิร์กช็อป</legend>
+          <label class="choice-card" for="choice-photo">
+            <input id="choice-photo" type="radio" name="topic" value="photo">
+            <span class="choice-icon photo-icon" aria-hidden="true">◉</span>
+            <span class="choice-copy"><strong>ถ่ายภาพ</strong><small>ฝึกจัดแสงและเล่าเรื่องผ่านภาพ</small></span>
+            <span class="choice-check" aria-hidden="true">✓</span>
+          </label>
+          <label class="choice-card" for="choice-drawing">
+            <input id="choice-drawing" type="radio" name="topic" value="drawing">
+            <span class="choice-icon drawing-icon" aria-hidden="true">✎</span>
+            <span class="choice-copy"><strong>วาดเส้น</strong><small>ลองสเก็ตช์รูปจากสิ่งรอบตัว</small></span>
+            <span class="choice-check" aria-hidden="true">✓</span>
+          </label>
+          <button class="vote-button" id="vote-button" type="submit">
+            <span>หย่อนบัตรโหวต</span><span aria-hidden="true">↗</span>
+          </button>
+        </fieldset>
+      </form>
+      <p class="vote-status" id="vote-status" role="status" aria-live="polite">เลือกหัวข้อแล้วกดยืนยันเพื่อส่งเสียงของคุณ</p>
+
+      <div class="results-heading">
+        <div><p class="eyebrow">LIVE RESULTS · 03</p><h3>คะแนนตอนนี้</h3></div>
+        <span id="results-caption">รอเสียงจากคุณ</span>
+      </div>
+      <div class="result-list" id="result-list" aria-live="polite"></div>
+      <div class="poll-footer">
+        <span>โหวตได้หนึ่งครั้งต่อเบราว์เซอร์</span>
+        <span>ข้อมูลเก็บไว้ในเครื่องนี้</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>เลือกด้วยใจ หย่อนบัตรด้วยคีย์บอร์ดก็ได้</span>
+      <span>กิจกรรมชมรม · ตัวอย่างข้อมูลสำหรับทดลอง</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

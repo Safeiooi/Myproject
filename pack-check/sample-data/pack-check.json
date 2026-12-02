@@ -1,0 +1,10 @@
+{
+  "tripName": "งานทดสอบ",
+  "items": [
+    {"name":"สายชาร์จ","category":"อิเล็กทรอนิกส์","required":true,"packed":true},
+    {"name":"ป้ายราคา","category":"สินค้าบูธ","required":true,"packed":true},
+    {"name":"บัตรประชุม","category":"เอกสาร","required":true,"packed":false},
+    {"name":"ปากกา","category":"ทั่วไป","required":false,"packed":true},
+    {"name":"โคมไฟ","category":"ทั่วไป","required":false,"packed":false}
+  ]
+}

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="backdrop" x1="72" y1="0" x2="1051" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17283c"/>
+      <stop offset="1" stop-color="#233c4b"/>
+    </linearGradient>
+    <linearGradient id="box" x1="78" y1="46" x2="223" y2="188" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dc8158"/>
+      <stop offset="1" stop-color="#b84930"/>
+    </linearGradient>
+    <filter id="shadow" x="378" y="106" width="817" height="487" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="13"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.035 0 0 0 0 0.07 0 0 0 0 0.11 0 0 0 0.35 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+    <clipPath id="screen">
+      <rect x="407" y="127" width="759" height="424" rx="14"/>
+    </clipPath>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F0C995" fill-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#backdrop)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <path d="M0 459c138-61 259-53 394 9v162H0V459Z" fill="#1e3347" fill-opacity=".8"/>
+  <circle cx="333" cy="75" r="126" fill="#35525b" fill-opacity=".21"/>
+
+  <g font-family="Leelawadee UI, Tahoma, Segoe UI, sans-serif">
+    <rect x="64" y="58" width="206" height="32" rx="16" fill="#fff" fill-opacity=".08" stroke="#fff" stroke-opacity=".16"/>
+    <circle cx="82" cy="74" r="4" fill="#e4a154"/>
+    <text x="96" y="78" fill="#e8d9bf" font-size="10" font-weight="700" letter-spacing="1.7">LENDING DESK  /  01</text>
+
+    <text x="63" y="164" fill="#fffaf0" font-size="43" font-weight="800" letter-spacing="-.7">ของพร้อมใช้</text>
+    <text x="63" y="219" fill="#e78357" font-size="43" font-weight="800" letter-spacing="-.7">คนพร้อมลุย</text>
+    <text x="66" y="260" fill="#d1d9d4" font-size="16">โต๊ะยืมของสำหรับทีมที่แชร์อุปกรณ์</text>
+    <text x="66" y="287" fill="#aebdb9" font-size="13">รู้ว่ามีอะไรพร้อมใช้ ใครยืมไป และอะไรต้องเติม</text>
+
+    <rect x="65" y="320" width="89" height="36" rx="18" fill="#fffaf0" fill-opacity=".09" stroke="#fff" stroke-opacity=".18"/>
+    <text x="109.5" y="343" fill="#f3e5d0" font-size="12" font-weight="700" text-anchor="middle">ยืมของ</text>
+    <rect x="165" y="320" width="89" height="36" rx="18" fill="#fffaf0" fill-opacity=".09" stroke="#fff" stroke-opacity=".18"/>
+    <text x="209.5" y="343" fill="#f3e5d0" font-size="12" font-weight="700" text-anchor="middle">คืนของ</text>
+    <rect x="265" y="320" width="94" height="36" rx="18" fill="#fffaf0" fill-opacity=".09" stroke="#fff" stroke-opacity=".18"/>
+    <text x="312" y="343" fill="#f3e5d0" font-size="12" font-weight="700" text-anchor="middle">เช็กสต็อก</text>
+
+    <text x="65" y="407" fill="#95aaa8" font-family="Segoe UI, sans-serif" font-size="9" font-weight="700" letter-spacing="1.8">SHARED GEAR, READY TO GO</text>
+    <text x="65" y="582" fill="#98aaa8" font-size="11">ออฟไลน์ · ไม่ต้องติดตั้ง · เก็บข้อมูลบนเครื่อง</text>
+  </g>
+
+  <g transform="translate(66 466)">
+    <path d="m0 12 23-11 23 11v25L23 49 0 37V12Z" fill="url(#box)" stroke="#efb17f" stroke-opacity=".5" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="m0 12 23 13 23-13M23 25v24M15 7l23 13" stroke="#fff0d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="59" y="20" fill="#efe9da" font-size="12" font-weight="700">อุปกรณ์พร้อม คนพร้อมทำงาน</text>
+    <text x="59" y="40" fill="#93aaa5" font-size="10">BUILT FOR SHARING</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="398" y="118" width="777" height="442" rx="20" fill="#f8f6ef"/>
+    <g clip-path="url(#screen)">
+      <image href="images/desktop-home.png" x="407" y="127" width="759" height="424" preserveAspectRatio="xMidYMin slice"/>
+    </g>
+    <rect x="407.75" y="127.75" width="757.5" height="422.5" rx="13.25" stroke="#fff" stroke-opacity=".56" stroke-width="1.5"/>
+  </g>
+
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="967" y="77" width="151" height="34" rx="17" fill="#d8e6dc"/>
+    <circle cx="985" cy="94" r="4" fill="#2a7961"/>
+    <text x="999" y="98" fill="#294b42" font-size="10" font-weight="700" letter-spacing=".5">OFFLINE · LOCAL FIRST</text>
+  </g>
+</svg>

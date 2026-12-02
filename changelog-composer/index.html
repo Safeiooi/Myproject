@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e7">
+  <meta name="description" content="เขียน release notes ภาษาไทย ดูตัวอย่าง Markdown และบันทึกร่างในเบราว์เซอร์">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>ผู้ช่วยเขียนบันทึกรุ่น · Changelog Composer</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ผู้ช่วยเขียนบันทึกรุ่น หน้าหลัก">
+      <span class="brand-icon" aria-hidden="true">✎</span>
+      <span><strong>โต๊ะบันทึกรุ่น</strong><small>CHANGELOG COMPOSER</small></span>
+    </a>
+    <span class="offline-label"><span></span> บันทึกร่างในเบราว์เซอร์</span>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">RELEASE NOTES · 01</p>
+        <h1 id="page-title">ทุกการเปลี่ยนแปลง<br><span>เล่าได้ชัดในหน้าเดียว</span></h1>
+        <p>จัดรายการ ตรวจตัวอย่าง Markdown แล้วส่งออกเป็นไฟล์พร้อมแชร์</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span class="paper-sheet">✎</span><span class="hero-star">✦</span><span class="hero-dot"></span></div>
+      <span class="hero-stamp">EDITOR’S DESK · 2027</span>
+    </section>
+
+    <div class="workspace">
+      <section class="editor panel" aria-labelledby="editor-title">
+        <div class="panel-heading">
+          <div><p class="eyebrow">COMPOSE · 02</p><h2 id="editor-title">รายละเอียดรุ่น</h2></div>
+          <span class="step-badge">1 / 2</span>
+        </div>
+        <div class="release-fields">
+          <label class="field version-field"><span>เวอร์ชัน</span><input id="version" type="text" value="1.2.0" maxlength="40" autocomplete="off" aria-describedby="version-help"><small id="version-help">เช่น 1.2.0</small></label>
+          <label class="field date-field"><span>วันที่เผยแพร่</span><input id="release-date" type="date" value="2027-01-02"></label>
+        </div>
+        <div class="list-heading">
+          <div><h3>รายการเปลี่ยนแปลง</h3><p>แก้ข้อความหรือหมวดได้ทันที · ใช้ลูกศรเรียงรายการ</p></div>
+          <span id="entry-count" class="entry-count">2 รายการ</span>
+        </div>
+        <div id="entries" class="entries" aria-label="รายการเปลี่ยนแปลง"></div>
+        <form id="add-form" class="add-form">
+          <label class="field add-category"><span>หมวด</span><select id="new-category"><option value="Added">Added · เพิ่มใหม่</option><option value="Changed">Changed · เปลี่ยนแปลง</option><option value="Fixed">Fixed · แก้ไข</option></select></label>
+          <label class="field add-description"><span>รายละเอียด</span><input id="new-description" type="text" maxlength="180" placeholder="เช่น เพิ่มตัวกรองรายการ" required></label>
+          <button class="add-button" type="submit"><span aria-hidden="true">＋</span> เพิ่มรายการ</button>
+        </form>
+        <div class="save-status" id="save-status" role="status" aria-live="polite"><span aria-hidden="true">●</span> ฉบับร่างพร้อมแก้ไข</div>
+      </section>
+
+      <section class="preview panel" aria-labelledby="preview-title">
+        <div class="panel-heading">
+          <div><p class="eyebrow">LIVE PREVIEW · 03</p><h2 id="preview-title">ตัวอย่าง Markdown</h2></div>
+          <span class="file-type">.MD</span>
+        </div>
+        <div class="preview-paper"><pre id="markdown-preview" aria-live="polite"></pre></div>
+        <div class="export-row">
+          <p>บันทึกเป็นไฟล์ UTF-8<br><strong id="filename">CHANGELOG-1.2.0.md</strong></p>
+          <button class="download-button" id="download" type="button"><span aria-hidden="true">↓</span> ดาวน์โหลด .md</button>
+        </div>
+        <p class="draft-note"><span aria-hidden="true">▣</span> บันทึกร่างอัตโนมัติบนเบราว์เซอร์นี้</p>
+      </section>
+    </div>
+    <footer class="footer"><span>จัดหมวดชัด อ่านง่าย พร้อมเขียน release notes</span><span>ไม่มีข้อมูลส่งออกจากอุปกรณ์</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

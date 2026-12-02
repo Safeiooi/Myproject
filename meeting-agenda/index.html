@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2b3c4b">
+  <meta name="description" content="จัดลำดับวาระประชุมและคำนวณเวลาเริ่มกับเวลาจบใหม่ทันที">
+  <link rel="icon" href="assets/clock.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>วาระประชุม · Meeting Agenda</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="วาระประชุม หน้าหลัก">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><circle cx="16" cy="17" r="11"/><path d="M16 10v7l5 3M12 3h8M16 3v3M24 7l2-2"/></svg>
+      </span>
+      <span><strong>วาระประชุม</strong><small>TEAM MEETING · AGENDA</small></span>
+    </a>
+    <span class="offline-label"><span></span> จัดเวลาในเครื่อง</span>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">MEETING PLANNER · 01</p>
+        <h1 id="page-title">ทุกวาระมีเวลา<br><span>ประชุมจบตรงประเด็น</span></h1>
+        <p>จัดลำดับหัวข้อ กำหนดเวลา และดูเวลาประชุมใหม่ได้ทันทีเมื่อสลับวาระ</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="clock-glow"></span>
+        <svg viewBox="0 0 120 120">
+          <circle cx="60" cy="62" r="39"/>
+          <path d="M60 38v25l18 11M45 8h30M60 8v15M89 25l9-9"/>
+          <path d="M23 90h20M77 90h20M60 101v11"/>
+        </svg>
+        <span>09:00<br>START</span>
+      </div>
+      <span class="hero-stamp">ทีมเล็ก เวลาชัด · 09:00 น.</span>
+    </section>
+
+    <section class="meeting-summary" aria-label="สรุปเวลาประชุม">
+      <article class="summary-card">
+        <span>เริ่มประชุม</span>
+        <strong id="meeting-start">09:00</strong>
+        <small>นาฬิกาเริ่มต้น</small>
+      </article>
+      <article class="summary-card">
+        <span>จำนวนวาระ</span>
+        <strong id="agenda-count">3</strong>
+        <small>รายการในกำหนดการ</small>
+      </article>
+      <article class="summary-card summary-end">
+        <span>ประชุมจบ</span>
+        <strong id="meeting-end">09:35</strong>
+        <small>เวลารวมทุกวาระ</small>
+      </article>
+    </section>
+
+    <section class="agenda-panel" aria-labelledby="agenda-title">
+      <div class="panel-heading">
+        <div><p class="eyebrow">RUN OF SHOW · 02</p><h2 id="agenda-title">กำหนดการประชุมทีม</h2></div>
+        <span class="duration-note">เริ่ม 09:00 น. · เลื่อนวาระเพื่อจัดลำดับใหม่</span>
+      </div>
+      <ol class="agenda-list" id="agenda-list" aria-live="polite"></ol>
+      <div class="panel-footer">
+        <span id="schedule-status" role="status" aria-live="polite">ใช้ปุ่มขึ้น / ลง เพื่อย้ายวาระ</span>
+        <span>เวลาเริ่มและจบคำนวณตามลำดับปัจจุบัน</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>เริ่มตรงเวลา จบตรงประเด็น</span>
+      <span>ข้อมูลตัวอย่าง · ใช้งานออฟไลน์</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

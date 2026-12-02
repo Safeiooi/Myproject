@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#365a51">
+  <title>Pocket Route Cards · แผนการเดินทาง</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">➜</span><div><strong>Pocket Route</strong><small>WAYFINDING CARD · A10</small></div></div>
+    <button id="print-route" type="button">พิมพ์แผน</button>
+  </header>
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow">ROUTE BUILDER</p><h1>แผนการเดินทาง</h1><p>เขียนจุดสังเกต สัญลักษณ์ และระยะทางให้ผู้เข้าร่วมเดินตามง่าย</p></div>
+      <div class="summary" aria-live="polite"><div><span>จำนวนช่วง</span><strong id="stage-count">3</strong></div><div><span>ระยะทางรวม</span><strong><span id="total-distance">240</span> ม.</strong></div></div>
+    </section>
+    <section class="composer">
+      <form id="route-form">
+        <label>จุดเริ่มต้น<input id="start-place" value="ประตู" maxlength="60"></label>
+        <label>จุดหมาย<input id="end-place" value="ลาน" maxlength="60"></label>
+        <label>ไอคอน<select id="route-icon"><option value="walk">เดิน</option><option value="left">เลี้ยวซ้าย</option><option value="right">เลี้ยวขวา</option><option value="finish">ถึงที่หมาย</option></select></label>
+        <label>ระยะทาง (เมตร)<input id="route-distance" type="number" min="0" max="10000" value="80"></label>
+        <label class="wide">คำบอกทาง<input id="route-text" maxlength="160" value="เดินตรงไปยังทางเชื่อมข้างซุ้มไม้"></label>
+        <button type="submit" class="add-stage">＋ เพิ่มช่วง</button>
+      </form>
+    </section>
+    <section class="route-sheet" aria-labelledby="route-title">
+      <div class="sheet-heading"><div><p class="eyebrow">YOUR ROUTE</p><h2 id="route-title"><span id="route-start">ประตู</span> → <span id="route-end">โต๊ะลงทะเบียน</span></h2></div><span class="sheet-total">รวม <strong id="sheet-total">240 ม.</strong></span></div>
+      <ol id="route-list" class="route-list" aria-live="polite"></ol>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263a42">
+  <meta name="description" content="สมุดรายจ่ายรายเดือน เลือกเดือนและหมวดเพื่อดูรายการกับยอดรวม">
+  <link rel="icon" href="assets/receipt.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>สมุดรายจ่าย · Monthly Expenses</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="สมุดรายจ่าย หน้าหลัก">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M8 4h16v24l-4-2-4 2-4-2-4 2V4Z"/><path d="M12 10h8M12 15h8M12 20h5"/></svg>
+      </span>
+      <span><strong>สมุดรายจ่าย</strong><small>MONTHLY EXPENSES</small></span>
+    </a>
+    <span class="offline-label"><span></span> เปิดใช้แบบออฟไลน์</span>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">PERSONAL FINANCE · 01</p>
+        <h1 id="page-title">ทุกบาทที่จ่าย<br><span>มองเห็นได้ในหน้าเดียว</span></h1>
+        <p class="hero-description">เลือกเดือนและหมวด เพื่อดูรายการพร้อมยอดรวมที่เปลี่ยนตามทันที</p>
+      </div>
+      <div class="hero-receipt" aria-hidden="true">
+        <svg viewBox="0 0 100 120">
+          <path d="M15 8h70v100l-12-7-11 7-12-7-11 7-12-7-12 7V8Z"/>
+          <path d="M30 30h40M30 45h40M30 60h27M30 83h40"/>
+          <circle cx="67" cy="72" r="13"/>
+          <path d="m61 72 4 4 8-9"/>
+        </svg>
+        <span>จดไว้<br>อุ่นใจกว่า</span>
+      </div>
+      <span class="hero-stamp">บันทึกประจำวัน · 2027</span>
+    </section>
+
+    <section class="summary" aria-label="สรุปรายจ่ายตามตัวกรอง">
+      <article class="summary-card summary-total">
+        <span class="summary-label">ยอดรวมที่เลือก</span>
+        <strong class="summary-value" id="total-amount" aria-live="polite">0 บาท</strong>
+        <span class="summary-note" id="summary-period"></span>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">จำนวนรายการ</span>
+        <strong class="summary-value" id="entry-count" aria-live="polite">0</strong>
+        <span class="summary-note">รายการในตาราง</span>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">หมวดที่เลือก</span>
+        <strong class="summary-value summary-category" id="selected-category">ทุกหมวด</strong>
+        <span class="summary-note">ปรับได้จากตัวกรอง</span>
+      </article>
+    </section>
+
+    <section class="ledger" aria-labelledby="ledger-title">
+      <div class="ledger-heading">
+        <div>
+          <p class="eyebrow">EXPENSE LEDGER · 02</p>
+          <h2 id="ledger-title">รายการรายจ่าย</h2>
+        </div>
+        <span class="visible-count" id="visible-count" aria-live="polite"></span>
+      </div>
+      <div class="filters">
+        <label class="filter-control">
+          <span>เดือน</span>
+          <select id="month-filter" aria-label="เลือกเดือน"></select>
+        </label>
+        <label class="filter-control">
+          <span>หมวด</span>
+          <select id="category-filter" aria-label="เลือกหมวดรายจ่าย">
+            <option value="all">ทุกหมวด</option>
+            <option value="อาหาร">อาหาร</option>
+            <option value="เดินทาง">เดินทาง</option>
+            <option value="บ้าน">บ้าน</option>
+            <option value="สาธารณูปโภค">สาธารณูปโภค</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="table-wrap">
+        <table class="expense-table">
+          <thead>
+            <tr>
+              <th scope="col">วันที่</th>
+              <th scope="col">หมวด</th>
+              <th scope="col">รายการ</th>
+              <th scope="col" class="amount-heading">จำนวนเงิน</th>
+            </tr>
+          </thead>
+          <tbody id="expense-rows"></tbody>
+        </table>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true">฿</span>
+          <strong>ไม่พบรายการในตัวกรองนี้</strong>
+          <span>ลองเลือกเดือนหรือหมวดอื่น</span>
+        </div>
+      </div>
+      <div class="ledger-total">
+        <span>รวมรายการที่แสดง</span>
+        <strong id="table-total">0 บาท</strong>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>เห็นรายจ่ายชัด วางแผนต่อได้ง่าย</span>
+      <span>ตัวอย่างข้อมูลสำหรับทดลองใช้ · ไม่ได้เชื่อมบัญชีธนาคาร</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

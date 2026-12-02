@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202322">
+  <title>โต๊ะปรับเวลาคำบรรยาย · Subtitle Offset Desk</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="workspace">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Subtitle Offset Desk">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="22" rx="5"/><path d="M8 13h7M8 18h4m5-5h7m-7 5h4"/></svg>
+        </span>
+        <span><strong>SUBTITLE DESK</strong><small>เครื่องมือจัดจังหวะ · Offline tool</small></span>
+      </a>
+      <span class="offline"><i></i> ทำงานในเครื่อง</span>
+    </header>
+
+    <section class="intro">
+      <div>
+        <p class="eyebrow">01 / TIMING WORKSPACE</p>
+        <h1>ขยับคำบรรยาย<br><span>ให้ตรงจังหวะ</span></h1>
+        <p class="lead">เลื่อนทุกคิวพร้อมกัน แล้วเทียบเวลาก่อนและหลังได้ทันที</p>
+      </div>
+      <div class="soundwave" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="control-panel" aria-label="ตั้งค่าการเลื่อนเวลา">
+      <div class="load-row">
+        <div><p class="control-label">SOURCE FILE <span>· ไฟล์ต้นฉบับ</span></p><p id="file-name" class="file-name">ยังไม่ได้เลือกไฟล์ · วางข้อความตัวอย่างได้เลย</p></div>
+        <label class="file-button" for="file-input"><span aria-hidden="true">＋</span> เปิดไฟล์ .srt</label>
+        <input id="file-input" type="file" accept=".srt,text/plain" hidden>
+      </div>
+      <div class="divider"></div>
+      <div class="offset-row">
+        <div><p class="control-label">GLOBAL OFFSET <span>· เลื่อนทุกคิวเป็นมิลลิวินาที</span></p><p class="helper">ค่าบวก = ช้าลง · ค่าลบ = เร็วขึ้น</p></div>
+        <div class="offset-input-wrap"><input id="offset-input" type="number" step="1" value="250" aria-label="ค่าที่ต้องการเลื่อนเป็นมิลลิวินาที"><span>ms</span></div>
+        <button id="reset-button" class="reset-button" type="button" aria-label="คืนค่าตัวอย่าง">↺ <span>คืนค่า</span></button>
+      </div>
+    </section>
+
+    <section class="preview-section" aria-labelledby="preview-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">LIVE PREVIEW</p><h2 id="preview-title">ตรวจคิวก่อนส่งออก</h2></div>
+        <span id="cue-count" class="cue-count">0 คิว</span>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div class="column-head" aria-hidden="true"><span>คิว / ข้อความ</span><span>เวลาเดิม</span><span class="arrow-head">→</span><span>เวลาหลังเลื่อน</span></div>
+      <div id="cue-list" class="cue-list"></div>
+      <div id="empty-state" class="empty-state" hidden>ยังไม่มีคิวคำบรรยาย · เปิดไฟล์ .srt หรือวางข้อความด้านล่าง</div>
+    </section>
+
+    <section class="paste-panel">
+      <label for="subtitle-text"><span>วางข้อความ SRT</span><small>หรือแก้ไขต้นฉบับที่เลือกไว้</small></label>
+      <textarea id="subtitle-text" spellcheck="false" aria-label="ข้อความไฟล์ SRT"></textarea>
+    </section>
+
+    <footer class="footer">
+      <p>เลขคิว ข้อความ และรูปแบบบรรทัดจะคงเดิม · UTF-8</p>
+      <button id="download-button" class="download-button" type="button"><span aria-hidden="true">↓</span> ดาวน์โหลด retimed.srt</button>
+    </footer>
+  </main>
+  <script>
+    document.getElementById("subtitle-text").value = "1\n00:00:01,000 --> 00:00:02,500\nเปิดฉาก\n\n2\n00:00:03,100 --> 00:00:04,000\nจบฉาก";
+  </script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5efe4">
+  <meta name="description" content="ปรับปริมาณวัตถุดิบสูตรข้าวต้มเห็ดตามจำนวนคน">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>ปรับสูตรตามจำนวนคน · Recipe Scaler</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ครัวอุ่นใจ หน้าหลัก">
+      <span class="brand-icon" aria-hidden="true">♨</span>
+      <span><strong>ครัวอุ่นใจ</strong><small>RECIPE SCALER</small></span>
+    </a>
+    <span class="offline-label"><span></span> เปิดใช้แบบออฟไลน์</span>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">COOK TOGETHER · 01</p>
+        <h1 id="page-title">เพิ่มคนกิน<br><span>ปรับสูตรได้พอดี</span></h1>
+        <p>เปลี่ยนจำนวนเสิร์ฟ แล้วดูปริมาณใหม่เทียบกับสูตรเดิม</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span class="steam">〰</span><span class="pot">♨</span><span class="herb">✿</span></div>
+      <span class="hero-stamp">ครัวเล็ก ๆ · มื้ออบอุ่น</span>
+    </section>
+
+    <section class="recipe-card" aria-labelledby="recipe-title">
+      <div class="recipe-heading">
+        <div><p class="eyebrow">MUSHROOM RICE SOUP · 02</p><h2 id="recipe-title">ข้าวต้มเห็ด</h2><p class="recipe-note">สูตรเรียบง่าย อุ่นสบายสำหรับทุกคน</p></div>
+        <div class="serving-control">
+          <label for="servings">จำนวนคน</label>
+          <div class="serving-input"><span aria-hidden="true">♨</span><input id="servings" type="number" min="1" step="1" value="2" inputmode="numeric" aria-describedby="serving-error"></div>
+          <span class="serving-unit">ที่</span>
+        </div>
+      </div>
+      <p class="validation-message" id="serving-error" role="alert" hidden>กรุณาระบุจำนวนคนเป็นจำนวนเต็มบวก</p>
+      <div class="serving-summary"><span class="summary-dot" aria-hidden="true">●</span><span id="scale-summary">แสดงปริมาณสำหรับ 2 คน · คำนวณจากสูตรตั้งต้น 2 คน</span></div>
+
+      <div class="ingredient-heading">
+        <h3>วัตถุดิบ</h3>
+        <div class="column-labels"><span>สูตรเดิม · 2 คน</span><span>สูตรใหม่ · <strong id="new-servings-label">2 คน</strong></span></div>
+      </div>
+      <div id="ingredients" class="ingredient-list"></div>
+
+      <form class="add-form" id="add-form">
+        <p class="add-title"><span aria-hidden="true">＋</span> เพิ่มวัตถุดิบ</p>
+        <div class="add-fields">
+          <label class="field ingredient-name"><span>ชื่อวัตถุดิบ</span><input id="new-name" type="text" maxlength="60" placeholder="เช่น ต้นหอม" required></label>
+          <label class="field ingredient-amount"><span>ปริมาณสำหรับ 2 คน</span><input id="new-amount" type="number" min="0.01" step="any" placeholder="เช่น 2" required></label>
+          <label class="field ingredient-unit"><span>หน่วย</span><input id="new-unit" type="text" maxlength="20" placeholder="เช่น ต้น" required></label>
+          <button class="add-button" type="submit">เพิ่ม</button>
+        </div>
+      </form>
+      <footer class="recipe-footer"><span>ปริมาณแสดงทศนิยมไม่เกิน 2 ตำแหน่ง</span><span>สูตรตั้งต้น · 2 ที่</span></footer>
+    </section>
+
+    <footer class="page-footer"><span>ทำอาหารเท่าที่พอดี แชร์ความสุขได้ทุกมื้อ</span><span>คำนวณจากสัดส่วนสูตรตั้งต้น</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

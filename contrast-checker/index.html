@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contrast Checker</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="half-icon" aria-hidden="true"></div><div><p>WCAG 2.x</p><h1>คู่สีอ่านง่าย</h1></div></header>
+    <section class="checker">
+      <aside class="inputs">
+        <div class="field"><label for="textHex">สีตัวอักษร</label><div class="color-row"><input id="textHex" class="hex" value="#777777" maxlength="7" spellcheck="false" aria-describedby="textError"><input id="textColor" type="color" value="#777777" aria-label="เลือกสีตัวอักษร"></div><p id="textError" class="error"></p></div>
+        <button id="swapColors" class="swap" type="button" title="สลับคู่สี"><span class="swap-icon" aria-hidden="true">◐</span><span>สลับคู่สี</span></button>
+        <div class="field"><label for="bgHex">สีพื้นหลัง</label><div class="color-row"><input id="bgHex" class="hex" value="#FFFFFF" maxlength="7" spellcheck="false" aria-describedby="bgError"><input id="bgColor" type="color" value="#ffffff" aria-label="เลือกสีพื้นหลัง"></div><p id="bgError" class="error"></p></div>
+      </aside>
+      <section id="preview" class="preview" aria-live="polite">
+        <p class="eyebrow">ตัวอย่างภาษาไทย</p>
+        <h2>สีที่อ่านชัด ช่วยให้ทุกคนเข้าถึง</h2>
+        <p>ข้อความเนื้อหา ตัวอย่างสำหรับตรวจความต่างสีตัวอักษรกับพื้นหลัง ทั้งในขนาดปกติและขนาดใหญ่</p>
+      </section>
+      <aside class="results">
+        <div class="ratio-box"><span>อัตราส่วน</span><strong id="ratio">4.48</strong><em>ต่อ 1</em></div>
+        <div class="result-row"><div><strong>ข้อความปกติ</strong><small>เกณฑ์ AA 4.5 : 1</small></div><span id="normalResult" class="badge fail">ต้องปรับ</span></div>
+        <div class="result-row"><div><strong>ข้อความขนาดใหญ่</strong><small>เกณฑ์ AA 3 : 1</small></div><span id="largeResult" class="badge pass">ผ่าน</span></div>
+      </aside>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

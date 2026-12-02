@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6ed">
+  <meta name="description" content="เกมฝึกแยกขยะลงถังรีไซเคิล อินทรีย์ และทั่วไป">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>เกมแยกขยะสามถัง · Recycling Sorter</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="เกมแยกขยะ หน้าหลัก">
+      <span class="brand-icon" aria-hidden="true">♻</span>
+      <span><strong>แยกให้ถูกถัง</strong><small>RECYCLING SORTER</small></span>
+    </a>
+    <span class="offline-label"><span></span> เล่นได้แบบออฟไลน์</span>
+  </header>
+
+  <main class="page">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">SORT SMART · 01</p>
+        <h1 id="page-title">ของชิ้นนี้<br><span>ควรลงถังไหน?</span></h1>
+        <p>อ่านกติกา เลือกถัง แล้วดูคำเฉลยก่อนเล่นชิ้นถัดไป</p>
+      </div>
+      <div class="intro-art" aria-hidden="true">
+        <span class="sun"></span>
+        <span class="art-leaf">✳</span>
+        <span class="art-bin">♻</span>
+        <span class="art-spark">✦</span>
+      </div>
+      <span class="hero-stamp">ลดขยะ เริ่มที่เรา</span>
+    </section>
+
+    <section class="rules" aria-labelledby="rules-title">
+      <div class="section-title">
+        <div><p class="eyebrow">THREE BINS · 02</p><h2 id="rules-title">กติกาแยกขยะ</h2></div>
+        <span class="rules-note">ดูชื่อและไอคอน ไม่ต้องจำสี</span>
+      </div>
+      <div class="bin-legend">
+        <article class="legend-card recycle">
+          <span class="bin-icon" aria-hidden="true">♻</span>
+          <div><strong>รีไซเคิล</strong><small>วัสดุสะอาดตามที่ระบุ</small></div>
+        </article>
+        <article class="legend-card organic">
+          <span class="bin-icon" aria-hidden="true">❧</span>
+          <div><strong>อินทรีย์</strong><small>เศษผักและผลไม้</small></div>
+        </article>
+        <article class="legend-card general">
+          <span class="bin-icon" aria-hidden="true">▤</span>
+          <div><strong>ทั่วไป</strong><small>ของใช้แล้วหรือปนเปื้อน</small></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="game-card" id="game-card" aria-labelledby="game-title">
+      <div class="game-heading">
+        <div><p class="eyebrow">QUICK SORT · 03</p><h2 id="game-title" tabindex="-1">เลือกถังให้ขยะชิ้นนี้</h2></div>
+        <div class="score-pill"><span>คะแนน</span><strong id="score">0</strong><span class="score-total">/ 4</span></div>
+      </div>
+      <div class="progress-row">
+        <span id="item-counter">ชิ้นที่ 1 จาก 4</span>
+        <div class="progress-track" role="progressbar" aria-label="ความคืบหน้าของเกม" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+          <span id="progress-fill"></span>
+        </div>
+      </div>
+      <div id="play-area"></div>
+    </section>
+
+    <footer class="footer">
+      <span>ตอบครั้งแรกเท่านั้นที่นำมาคิดคะแนน</span>
+      <span>เกมตัวอย่าง · ใช้กติกาที่แสดงด้านบน</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

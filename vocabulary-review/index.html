@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#39453b">
+  <meta name="description" content="ทบทวนคำศัพท์ญี่ปุ่นด้วยบัตรคำ พลิกดูความหมายและติดตามสถานะการจำ">
+  <link rel="icon" href="assets/flashcards.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>ทบทวนคำศัพท์ · Vocabulary Review</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="บัตรคำศัพท์ หน้าหลัก">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M11 5h16v21H11zM7 9H5v18h16v-1M15 10h8M15 15h8M15 20h5"/></svg>
+      </span>
+      <span><strong>ทบทวนคำศัพท์</strong><small>JAPANESE FLASHCARDS</small></span>
+    </a>
+    <span class="offline-label"><span></span> บันทึกสถานะในเครื่อง</span>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">DAILY STUDY · 01</p>
+        <h1 id="page-title">พลิกทีละใบ<br><span>จำได้ทีละคำ</span></h1>
+        <p>ฝึกคำศัพท์ญี่ปุ่นด้วยบัตรคำสั้น ๆ ดูความหมาย แล้วเลือกว่าจะจำได้หรือกลับมาฝึกอีกครั้ง</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="paper-disc"></span>
+        <svg viewBox="0 0 132 112">
+          <path d="m31 24 61-12 16 70-61 13-16-71Z"/>
+          <path d="m20 34 61-12 16 70-61 13-16-71Z"/>
+          <path d="m9 44 61-12 16 70-61 13L9 44Z"/>
+          <path d="m28 61 34-7M30 73l34-7M32 85l22-5"/>
+        </svg>
+        <span>めくって<br>おぼえよう</span>
+      </div>
+      <span class="hero-stamp">หนึ่งคำต่อหนึ่งก้าว · 01</span>
+    </section>
+
+    <section class="summary" aria-label="สรุปการทบทวน">
+      <article class="summary-card summary-known">
+        <span>จำได้</span>
+        <strong><b id="known-count">0</b><small> / 6 ใบ</small></strong>
+        <span class="summary-track"><i id="known-progress"></i></span>
+      </article>
+      <article class="summary-card summary-pending">
+        <span>รอทบทวน</span>
+        <strong><b id="pending-count">6</b><small> ใบ</small></strong>
+        <span class="summary-caption">เลือก “ฝึกอีกครั้ง” เพื่อคงไว้ในรายการนี้</span>
+      </article>
+      <article class="summary-card summary-total">
+        <span>บัตรคำทั้งหมด</span>
+        <strong><b id="total-count">6</b><small> ใบ</small></strong>
+        <span class="summary-caption">ตัวอย่างคำศัพท์ภาษาญี่ปุ่น</span>
+      </article>
+    </section>
+
+    <section class="deck-section" aria-labelledby="deck-title">
+      <div class="deck-heading">
+        <div><p class="eyebrow">FLASHCARD DECK · 02</p><h2 id="deck-title">ชุดคำศัพท์วันนี้</h2></div>
+        <label class="filter-control"><span>แสดงบัตร</span>
+          <select id="status-filter" aria-label="กรองบัตรตามสถานะ">
+            <option value="all">ทั้งหมด</option>
+            <option value="pending">รอทบทวน</option>
+            <option value="known">จำได้</option>
+          </select>
+        </label>
+      </div>
+      <p class="deck-hint">แตะบัตรหรือโฟกัสแล้วกด Enter / Space เพื่อพลิกดูความหมาย</p>
+      <div class="card-grid" id="card-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>ยังไม่มีบัตรในสถานะนี้</div>
+    </section>
+
+    <footer class="footer">
+      <span>ฝึกวันละนิด ความหมายติดตัวไปนาน</span>
+      <span>ข้อมูลเก็บในเบราว์เซอร์เครื่องนี้</span>
+    </footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

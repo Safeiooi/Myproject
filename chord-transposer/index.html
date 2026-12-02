@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5eee2">
+  <title>เลื่อนคีย์คอร์ด · Chord Transposer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Chord Transposer">
+        <span class="pick-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M10 4 25 19a4.2 4.2 0 0 1-6 6L4 10a4.2 4.2 0 0 1 6-6Z"/><path d="m8 8 3-3m1 9 3-3m1 9 3-3"/></svg></span>
+        <span><b>POCKET MUSIC TOOLS</b><small>เครื่องมือสำหรับคนเล่นดนตรี</small></span>
+      </a>
+      <span class="offline"><i></i> ใช้งานออฟไลน์</span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">GUITAR / CHORDS</p><h1>เปลี่ยนคีย์<br><span>ให้เข้ากับเสียง</span></h1><p>ใส่ชุดคอร์ดเดิม เลือกระยะเลื่อน แล้วเล่นต่อได้เลย</p></div>
+      <div class="string-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="hero-mark" aria-hidden="true">♬</div>
+    </section>
+
+    <section class="input-card">
+      <div class="card-title"><span class="step">01</span><div><h2>ชุดคอร์ดต้นฉบับ</h2><p>คั่นแต่ละคอร์ดด้วยช่องว่าง</p></div></div>
+      <label class="sr-only" for="chords-input">ชุดคอร์ด</label>
+      <input id="chords-input" class="chords-input" type="text" value="C Am F G" spellcheck="false" autocomplete="off" aria-describedby="supported-hint">
+      <div class="input-footer"><span id="supported-hint">รองรับ A–G · # / b · Major และ minor (m)</span><span id="chord-count">4 คอร์ด</span></div>
+    </section>
+
+    <section class="transpose-card">
+      <div class="transpose-heading"><div class="card-title"><span class="step">02</span><div><h2>เลือกระยะเลื่อน</h2><p>เปรียบเทียบทีละคอร์ด</p></div></div><div class="semitone-badge"><span id="step-value">+2</span><small>ครึ่งเสียง</small></div></div>
+      <div class="slider-labels"><span>−12</span><span>เดิม</span><span>+12</span></div>
+      <input id="transpose-slider" type="range" min="-12" max="12" step="1" value="2" aria-label="ระยะเลื่อนเป็นครึ่งเสียง">
+      <div class="chord-table" role="table" aria-label="เปรียบเทียบคอร์ด">
+        <div class="table-head" role="row"><span role="columnheader">ต้นฉบับ</span><span aria-hidden="true"></span><span role="columnheader">คีย์ใหม่ · #</span></div>
+        <div id="chord-results" class="chord-results"></div>
+      </div>
+      <div id="unsupported-message" class="unsupported" role="status" aria-live="polite" hidden></div>
+      <div class="result-footer"><span id="result-summary">+2 ครึ่งเสียง · จากชุดต้นฉบับ</span><button id="copy-button" class="copy-button" type="button">คัดลอกผลลัพธ์ <span aria-hidden="true">↗</span></button></div>
+    </section>
+
+    <footer><span>♪</span> ผลลัพธ์คำนวณจากชุดคอร์ดต้นฉบับทุกครั้ง</footer>
+  </main>
+</body>
+</html>
