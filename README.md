@@ -7,6 +7,7 @@
 ### ตัวอย่างโปรเจกต์ในรีโพนี้
 
 - [Helpdesk Dashboard](index.html) — ติดตาม ค้นหา และปิดเคสซัพพอร์ตแบบออฟไลน์
+- [คิวช่วยเหลือ · Support Desk](support-desk/README.md) — กรองและปิดเคส พร้อมติดตามทีมและความเร่งด่วน
 - [โต๊ะยืมของ · Lending Desk](lending-desk/README.md) — ดูสต็อกอุปกรณ์ส่วนกลาง ยืม/คืน และเปิดดูประวัติ
 - [ชั้นเก็บอะไหล่ · Parts Inventory](parts-inventory/README.md) — เบิกอะไหล่และกรองของที่ถึงจุดสั่งซื้อ
 - [สมุดรายจ่าย · Monthly Expenses](monthly-expenses/README.md) — เลือกเดือนและหมวดเพื่อดูรายการกับยอดรวม
@@ -77,6 +78,8 @@ LARGEST FILES (up to 5)
 ### What it does and how it helps
 
 Helpdesk Dashboard is a simple ticket tracker for small support teams. It brings user requests into one list instead of spreading them across multiple places. The team can see open and closed workloads, find requests, filter by status, and view tickets by category—making it easier to follow up and less likely that a request gets overlooked.
+
+The separate [Support Desk queue](support-desk/README.md) demonstrates the D01 flow with assigned teams, urgency labels, and keyboard-friendly case closing.
 
 ### Features
 

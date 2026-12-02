@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1d2b45">
+  <meta name="description" content="แดชบอร์ดคิวช่วยเหลือ กรองเคสเปิดและอัปเดตสถานะได้">
+  <link rel="icon" href="assets/headset.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>คิวช่วยเหลือ · Support Desk</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="คิวช่วยเหลือ หน้าหลัก">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M5 17v-2a11 11 0 0 1 22 0v2M5 17h5v8H8a3 3 0 0 1-3-3v-5ZM27 17h-5v8h2a3 3 0 0 0 3-3v-5ZM22 26a7 7 0 0 1-6 3h-2"/></svg>
+      </span>
+      <span><strong>คิวช่วยเหลือ</strong><small>TEAM SUPPORT · DESK</small></span>
+    </a>
+    <span class="offline-label"><span></span> จัดการเคสในเครื่องนี้</span>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">SUPPORT QUEUE · 01</p>
+        <h1 id="page-title">ทุกเคสมีคนดูแล<br><span>งานค้างไม่หลุดสายตา</span></h1>
+        <p>เห็นทีมรับผิดชอบ ความเร่งด่วน และสถานะ แล้วปิดงานเมื่อช่วยเหลือเสร็จ</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="signal signal-one"></span><span class="signal signal-two"></span>
+        <svg viewBox="0 0 120 112"><path d="M23 55v-9a37 37 0 0 1 74 0v9M23 55h17v30H33a10 10 0 0 1-10-10V55ZM97 55H80v30h7a10 10 0 0 0 10-10V55ZM81 88a22 22 0 0 1-20 13h-8"/><path d="M48 42a12 12 0 0 1 24 0v6H48z"/></svg>
+        <span>LISTEN<br>HELP<br>RESOLVE</span>
+      </div>
+      <span class="hero-stamp">ทีมเล็กช่วยกัน · 01</span>
+    </section>
+
+    <section class="summary" aria-label="สรุปคิวช่วยเหลือ">
+      <article class="summary-card"><span>เคสทั้งหมด</span><strong id="total-count">0</strong><small>รายการในคิว</small></article>
+      <article class="summary-card summary-open"><span>ยังเปิด</span><strong id="open-count">0</strong><small>รอหรือกำลังจัดการ</small></article>
+      <article class="summary-card summary-closed"><span>ปิดแล้ว</span><strong id="closed-count">0</strong><small>แก้ไขเรียบร้อย</small></article>
+    </section>
+
+    <section class="queue-panel" aria-labelledby="queue-title">
+      <div class="panel-heading">
+        <div><p class="eyebrow">INBOX · 02</p><h2 id="queue-title">รายการเคสช่วยเหลือ</h2></div>
+        <label class="filter-control"><span>แสดงสถานะ</span>
+          <select id="status-filter" aria-label="กรองเคสตามสถานะ">
+            <option value="open">เปิด</option>
+            <option value="closed">ปิดแล้ว</option>
+            <option value="all">ทั้งหมด</option>
+          </select>
+        </label>
+      </div>
+      <p class="queue-count" id="visible-count" aria-live="polite"></p>
+      <div class="case-list" id="case-list"></div>
+      <div class="empty-state" id="empty-state" hidden>ไม่มีเคสในสถานะนี้</div>
+      <div class="status-message" id="status-message" role="status" aria-live="polite" hidden></div>
+      <div class="panel-footer">
+        <span>คำว่า “ด่วน” กำกับความเร่งด่วนทุกเคสด้วยข้อความ</span>
+        <span>ข้อมูลตัวอย่าง · เก็บในเบราว์เซอร์</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>รับเรื่องไว้ ดูแลต่อ และปิดงานให้ชัด</span>
+      <span>ไม่มีการส่งข้อมูลออกจากเครื่อง</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
