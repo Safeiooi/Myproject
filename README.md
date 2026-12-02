@@ -20,6 +20,16 @@
 - [ทบทวนคำศัพท์ · Vocabulary Review](vocabulary-review/README.md) — พลิกบัตรศัพท์ญี่ปุ่นและติดตามคำที่จำได้
 - [แจ้งเรื่องชุมชน · Community Reports](community-reports/README.md) — กรองพื้นที่ รับเรื่อง และดูประวัติสถานะ
 - [วาระประชุม · Meeting Agenda](meeting-agenda/README.md) — เลื่อนวาระและคำนวณเวลาเริ่ม–จบใหม่
+- [โต๊ะปรับเวลาคำบรรยาย · Subtitle Offset Desk](subtitle-offset-desk/README.md) — เลื่อนเวลาคำบรรยาย SRT พร้อมตรวจตัวอย่างก่อนส่งออก
+- [เลื่อนคีย์คอร์ด · Chord Transposer](chord-transposer/README.md) — เปลี่ยนคีย์คอร์ดพร้อมคงรูปแบบเมเจอร์และไมเนอร์
+- [โต๊ะวาดตราพิกเซล · Pixel Stamp Studio](pixel-stamp-studio/README.md) — วาดตรา 8×8 และส่งออก PNG โปร่งใส
+- [คู่สีอ่านง่าย · Contrast Checker](contrast-checker/README.md) — ตรวจอัตราส่วนคอนทราสต์ตามเกณฑ์ WCAG
+- [ผังที่นั่งงานเล็ก · Seating Planner](seating-planner/README.md) — จัดที่นั่งและสลับรายชื่อแขก
+- [เกมแยกขยะ · Recycling Sorter](recycling-sorter/README.md) — ฝึกแยกขยะพร้อมสรุปคำตอบที่ควรทบทวน
+- [ผู้ช่วยเขียนบันทึกรุ่น · Changelog Composer](changelog-composer/README.md) — เรียบเรียงและดาวน์โหลด release notes ภาษาไทย
+- [ปรับสูตรอาหาร · Recipe Scaler](recipe-scaler/README.md) — คำนวณวัตถุดิบตามจำนวนคน
+- [บอร์ดงาน · Pocket Kanban](pocket-kanban/README.md) — จัดการ์ดงานสามสถานะและบันทึกในเครื่อง
+- [การ์ดเส้นทาง · Pocket Route Cards](pocket-route-cards/README.md) — ทำแผนที่เส้นทางพร้อมระยะทางรวม
 - [Folder Report สำหรับ Windows](#เครื่องมือ-windows-folder-report) — สรุปขนาดไฟล์ในโฟลเดอร์ด้วย PowerShell
 
 ### โปรเจกต์นี้ทำอะไร และช่วยอย่างไร
@@ -77,6 +87,17 @@ LARGEST FILES (up to 5)
 
 โฟลเดอร์ว่างจะแสดง `Files found: 0`, `Total size: 0 B`, และข้อความว่าไม่มีไฟล์ในทั้งสองส่วนของรายงาน
 
+### เครื่องมือ Windows เพิ่มเติม
+
+- [Thai CSV Desk](thai-csv-desk/docs/README.md) — ตรวจ CSV ภาษาไทยและส่งออก UTF-8 พร้อม BOM
+- [Focus Dial](focus-dial/docs/README.md) — จับเวลาทำงานและพักด้วย Stopwatch
+- [Pack Check](pack-check/README.md) — เช็กรายการของจำเป็นและบันทึกแยกตามทริป
+- [Receipt Rollup](receipt-rollup/README.md) — รวมยอดใบเสร็จรายเดือนและส่งออกรายงาน HTML
+- [Copy Check](copy-check/README.md) — เทียบไฟล์สองโฟลเดอร์ด้วย SHA-256 แบบอ่านอย่างเดียว
+- [Local Mixtape](local-mixtape/README.md) — จัดลำดับเพลงและส่งออก M3U8
+- [Markdown Lens](markdown-lens/README.md) — แปลง Markdown เป็น HTML สำหรับอ่านออฟไลน์
+- [Label Bench](label-bench/README.md) — จัดหน้าฉลาก CSV สำหรับพิมพ์ A4
+
 ## English
 
 ### What it does and how it helps
@@ -92,6 +113,30 @@ The [Team Leave dashboard](team-leave/README.md) tracks sample leave balances an
 The [Folder Footprint utility](folder-footprint/README.md) scans folder sizes offline and exports a standalone HTML report, skipping junctions and symbolic links.
 
 The [Photo Contact Sheet utility](photo-contact-sheet/README.md) arranges JPEG/PNG previews in a four-column PNG while preserving image proportions.
+
+### Offline mini apps
+
+- [Subtitle Offset Desk](subtitle-offset-desk/README.md) previews and shifts SRT cue times before UTF-8 export.
+- [Chord Transposer](chord-transposer/README.md) transposes supported major/minor chords.
+- [Pixel Stamp Studio](pixel-stamp-studio/README.md) draws 8×8 pixel stamps and exports transparent PNGs.
+- [Contrast Checker](contrast-checker/README.md) checks WCAG text contrast thresholds.
+- [Seating Planner](seating-planner/README.md) arranges guests and swaps assigned seats.
+- [Recycling Sorter](recycling-sorter/README.md) teaches sorting and reviews incorrect answers.
+- [Changelog Composer](changelog-composer/README.md) drafts and exports release notes in Markdown.
+- [Recipe Scaler](recipe-scaler/README.md) scales ingredient quantities by serving count.
+- [Pocket Kanban](pocket-kanban/README.md) organizes and persists cards across three workflow columns.
+- [Pocket Route Cards](pocket-route-cards/README.md) creates ordered route steps with a total distance.
+
+### Additional Windows utilities
+
+- [Thai CSV Desk](thai-csv-desk/docs/README.md) previews Thai CSV encodings and exports UTF-8 with BOM.
+- [Focus Dial](focus-dial/docs/README.md) provides a desktop focus timer with pause and resume.
+- [Pack Check](pack-check/README.md) saves trip-specific packing checklists.
+- [Receipt Rollup](receipt-rollup/README.md) totals monthly receipts and exports a standalone HTML report.
+- [Copy Check](copy-check/README.md) compares two folders by SHA-256 without modifying either.
+- [Local Mixtape](local-mixtape/README.md) orders local audio paths and exports M3U8 playlists.
+- [Markdown Lens](markdown-lens/README.md) turns Markdown notes into offline HTML.
+- [Label Bench](label-bench/README.md) lays CSV labels out for A4 printing.
 
 ### Features
 

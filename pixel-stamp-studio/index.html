@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pixel Stamp Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand"><span class="stamp-icon" aria-hidden="true">▦</span><div><p>PORTABLE INK KIT</p><h1>Pixel Stamp Studio</h1></div></header>
+    </header>
+    <section class="studio">
+      <aside class="controls">
+        <label for="inkColor">สีหมึก <span id="inkName">#C74A4A</span></label>
+        <input id="inkColor" type="color" value="#c74a4a">
+        <div class="tools" role="toolbar" aria-label="เครื่องมือ">
+          <button id="drawTool" class="tool active" type="button" aria-pressed="true">✎ ระบาย</button>
+          <button id="eraseTool" class="tool" type="button" aria-pressed="false">⌫ ลบ</button>
+        </div>
+        <button id="clearGrid" class="outline" type="button">ล้างผืนงาน</button>
+        <div class="counter"><strong id="filledCount">0</strong><span>ช่องที่มีสี</span></div>
+      </aside>
+      <section class="workspace">
+        <div class="workspace-head"><h2>ผืนงาน 8 × 8</h2><span>ลูกศรเลือก · Space ใช้เครื่องมือ</span></div>
+        <div id="grid" class="pixel-grid" role="grid" aria-label="ตารางวาดพิกเซล 8 คูณ 8"></div>
+      </section>
+      <aside class="preview-panel">
+        <h2>ตัวอย่างตรา</h2>
+        <canvas id="preview" width="128" height="128" aria-label="ตัวอย่างตราพิกเซล"></canvas>
+        <button id="downloadPng" class="primary" type="button">⇩ ส่งออก PNG</button>
+      </aside>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

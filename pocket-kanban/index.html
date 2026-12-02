@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#78624a">
+  <title>Pocket Kanban · บอร์ดงานบนโต๊ะ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">▦</span><div><strong>Pocket Kanban</strong><small>PERSONAL WORKBOARD · A09</small></div></div>
+    <button class="add-trigger" id="open-add" type="button">＋ เพิ่มงาน</button>
+  </header>
+  <main>
+    <section class="board-heading">
+      <div><p class="eyebrow">TODAY'S BOARD</p><h1>บอร์ดงานบนโต๊ะ</h1></div>
+      <p id="board-status" role="status">เก็บงานไว้ในเครื่องนี้</p>
+    </section>
+    <section class="board" id="board" aria-label="บอร์ดคัมบัง">
+      <article class="column" data-column="todo">
+        <header><div><span class="dot todo"></span><h2>รอทำ</h2></div><strong class="count" data-count="todo">0</strong></header>
+        <div class="cards" data-list="todo"></div>
+      </article>
+      <article class="column" data-column="doing">
+        <header><div><span class="dot doing"></span><h2>กำลังทำ</h2></div><strong class="count" data-count="doing">0</strong></header>
+        <div class="cards" data-list="doing"></div>
+      </article>
+      <article class="column" data-column="done">
+        <header><div><span class="dot done"></span><h2>เสร็จแล้ว</h2></div><strong class="count" data-count="done">0</strong></header>
+        <div class="cards" data-list="done"></div>
+      </article>
+    </section>
+  </main>
+  <dialog id="card-dialog">
+    <form id="card-form" method="dialog">
+      <div class="dialog-heading"><div><p class="eyebrow">CARD DETAILS</p><h2 id="dialog-title">เพิ่มงานใหม่</h2></div><button class="icon-button" id="close-dialog" type="button" aria-label="ปิด">×</button></div>
+      <input type="hidden" id="card-id">
+      <label>ชื่องาน<input id="card-title" required maxlength="80" placeholder="เช่น ร่างโปสเตอร์"></label>
+      <label>โน้ตสั้น<textarea id="card-note" maxlength="240" rows="3" placeholder="รายละเอียดเล็กน้อย"></textarea></label>
+      <label>คอลัมน์<select id="card-column"><option value="todo">รอทำ</option><option value="doing">กำลังทำ</option><option value="done">เสร็จแล้ว</option></select></label>
+      <div class="dialog-actions"><button type="button" class="ghost" id="delete-card" hidden>ลบงาน</button><button type="submit" class="primary">บันทึก</button></div>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
