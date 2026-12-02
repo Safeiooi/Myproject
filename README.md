@@ -11,7 +11,7 @@ Helpdesk Dashboard เป็นหน้าเว็บสำหรับที�
 ### ความสามารถ
 
 - แสดงเคสตัวอย่าง 8 รายการเมื่อเปิดใช้ครั้งแรก พร้อมสรุปเคสทั้งหมด เคสที่ยังเปิด และเคสที่ปิดแล้ว
-- เพิ่มเคสด้วยชื่อเรื่องและหมวดหมู่ ค้นหาจากชื่อเรื่อง กรองตามสถานะ และปิดเคสจากรายการ
+- เพิ่มเคสด้วยชื่อเรื่องและหมวดหมู่ ค้นหาจากชื่อเรื่อง กรองตามสถานะ และปิดหรือเปิดเคสกลับมาอีกครั้งได้
 - แสดงกราฟจำนวนเคสแยกตามหมวดหมู่ และแจ้งเมื่อไม่พบรายการที่ค้นหา
 - บันทึกข้อมูลใน `localStorage` ของเบราว์เซอร์ เปิดหน้าเดิมใหม่แล้วยังเห็นข้อมูล และไม่เพิ่มเคสตัวอย่างซ้ำ
 - ใช้งานออฟไลน์ได้ ไม่ต้องติดตั้งแพ็กเกจหรือเชื่อมต่อบริการภายนอก
@@ -35,7 +35,7 @@ Helpdesk Dashboard is a simple ticket tracker for small support teams. It brings
 ### Features
 
 - Starts with eight sample tickets and live counts for all, open, and closed tickets
-- Add tickets with a title and category, search by title, filter by status, and close tickets from the list
+- Add tickets with a title and category, search by title, filter by status, and close or reopen tickets from the list
 - View a category chart and a clear message when no tickets match a search
 - Persists data in the browser's `localStorage` without re-adding sample tickets on later visits
 - Works offline with no package installation or external service
